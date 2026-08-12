@@ -1,0 +1,18 @@
+{
+  "name": "sms-manager",
+  "version": "1.0.0",
+  "description": "Local Node.js + Twilio SMS Order Group Manager with HTML admin dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "twilio": "^6.0.2"
+  }
+}
